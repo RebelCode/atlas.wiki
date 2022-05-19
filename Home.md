@@ -4,6 +4,14 @@ Atlas is a lightweight SQL builder library.
 
 Atlas is 100% agnostic of database clients and connections. It does not come equipped with any means of submitting queries to the database - you will have to handle that yourself. This is the reason we build Atlas.
 
+## Installation
+
+Install with [Composer](https://getcomposer.org/):
+
+```
+composer require rebelcode/atlas
+```
+
 ## Documentation
 
 _To be continued ..._
