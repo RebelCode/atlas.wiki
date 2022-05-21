@@ -43,7 +43,7 @@ class MySelect implements QueryTypeInterface
 }
 ```
 
-As shown in the example above, data from the query is obtained via `$query->get()`. Thisrretrieves the data from query with the corresponding key:
+As shown in the example above, data from the query is obtained via `$query->get()`. This retrieves the data from the query with the corresponding key. The query type classes provide constants for the standard data keys, such as `SELECT::FROM`.
 
 ```php
 $query = new Query($type, [
@@ -52,8 +52,5 @@ $query = new Query($type, [
 
 $query->get('from'); // 'my_table'
 ```
-
-
-The query type classes provide constants for the standard data keys, such as `SELECT::FROM`.
 
 Real code is often the best guide. Take a look at Atlas' [query type implementations](https://github.com/RebelCode/atlas/tree/main/src/QueryType).
