@@ -10,10 +10,6 @@ Install with [Composer](https://getcomposer.org/):
 composer require rebelcode/atlas
 ```
 
-## Documentation
-
-_To be continued ..._
-
 ## Why "Atlas"?
 
 The name is ironic.
