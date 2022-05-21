@@ -14,4 +14,4 @@ composer require rebelcode/atlas
 
 The name is ironic.
 
-The package is meant to be "lightweight" - we're not sure what the threshold for that criteria is. So we named the package after [Atlas](https://en.wikipedia.org/wiki/Atlas_(mythology)), the Greek god that holds up the world on his shoulders. Because well ... presumably, the world is pretty heavy, even for a god.
+The package is meant to be "lightweight" - we're not sure what the threshold for that criteria is. So we named the package after [Atlas](https://en.wikipedia.org/wiki/Atlas_(mythology)), the Greek god that holds up the world on his shoulders. Because well ... presumably, the world is pretty heavy, even for a titan god.
