@@ -1,0 +1,7 @@
+- [**Select Queries**](Select-Queries)
+- [**Insert Queries**](Insert-Queries)
+- [**Update Queries**](Update-Queries)
+- [**Delete Queries**](Delete-Queries)
+- [**Create Table Queries**](Create-Table-Queries)
+- [**Create Index Queries**](Create-Index-Queries)
+- [**Drop Table Queries**](Drop-Table-Queries)
